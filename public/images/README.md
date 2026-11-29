@@ -1,0 +1,1 @@
+Add the optimized WebP images from the original website archive here: horizon.webp, coast.webp, architecture.webp, autumn.webp, silence.webp, portrait.webp and face.webp. The binary assets have not yet been transferred.
