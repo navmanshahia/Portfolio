@@ -1,0 +1,1 @@
+<?php header('Content-Type: application/json');$p=dirname(__DIR__,2).'/storage/content.json';echo is_file($p)?(file_get_contents($p)?:'{}'):'{}';
